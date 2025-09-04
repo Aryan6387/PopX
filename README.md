@@ -1,7 +1,7 @@
 
 # PopX - Frontend Development Task 
 
-Live Demo: 
+Live Demo: https://pop-x-smoky-nine.vercel.app/
 
 This is a responsive landing page for PopX, built as a submission for the qualifying round of the Educase India Internship Program. The page is developed based on the provided Adobe XD design, focusing on pixel-perfect implementation, clean code, and a seamless user experience.
 
