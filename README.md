@@ -1,9 +1,9 @@
 
 # PopX - Frontend Development Task 
 
-Live Demo: https://popx-username.vercel.app 
+Live Demo: 
 
-This is a responsive landing page for PopX, built as a submission for the qualifying round of the [Company Name] Internship Program. The page is developed based on the provided Adobe XD design, focusing on pixel-perfect implementation, clean code, and a seamless user experience.
+This is a responsive landing page for PopX, built as a submission for the qualifying round of the Educase India Internship Program. The page is developed based on the provided Adobe XD design, focusing on pixel-perfect implementation, clean code, and a seamless user experience.
 
 # 🚀 Built With
 - Framework: React (with Vite)
@@ -14,8 +14,8 @@ This is a responsive landing page for PopX, built as a submission for the qualif
 # 📋 Project Overview
 The goal of this task was to translate the given Adobe XD design into a fully functional, responsive, and interactive single-page application. The page includes:
 
-- A modern and clean hero section.
-- A feature list section highlighting key services.
+- A modern and clean signup section.
+- An Account section highlighting key services.
 - Responsive design that works seamlessly on desktop, tablet, and mobile devices.
 - Interactive elements with appropriate hover and active states.
 
